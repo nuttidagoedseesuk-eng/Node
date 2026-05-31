@@ -1,0 +1,2 @@
+# Node
+node_modules/ .env .env.* *.log dist/ build/ .DS_Store Thumbs.db
